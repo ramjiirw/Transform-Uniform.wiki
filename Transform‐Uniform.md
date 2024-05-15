@@ -5,7 +5,7 @@
 
 **Transform for Uniform Training Files [Including User Guide]**
 
-_The course file can only run on 32 Bit MS Access_
+**_The course file can only run on 32 Bit MS Access_**
 
 1. Download and unzip the file
 2. Place the file where 32 bit MS Access is installed

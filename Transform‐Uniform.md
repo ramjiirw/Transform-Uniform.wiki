@@ -9,6 +9,6 @@ _The course file can only run on 32 Bit MS Access_
 
 1. Download and unzip the file
 2. Place the file where 32 bit MS Access is installed
-3. Test opening the file 'Transform_v35 MASTER 1.2'
+3. **Test opening the file 'Transform_v35 MASTER 1.2' using 32 bit MS Access**
 
 [Transform Uniform Training Files.zip](https://github.com/ramjiirw/Transform-Uniform/files/15292914/Transform.Uniform.Training.Files.zip)

@@ -11,4 +11,9 @@ _**The Transform tool can only be run on 32 Bit MS Access**_
 2. Place the files where 32 bit MS Access is installed
 3. **Test opening the file 'Transform_v35 MASTER 1.2' using 32 bit MS Access**
 
+The opened transform tool will appear as below:
+
+![image](https://github.com/ramjiirw/Transform-Uniform/assets/160412030/e98f4b28-b9e4-44a2-8e5d-17afec539cd1)
+
+
 [Transform Uniform Training Files.zip](https://github.com/ramjiirw/Transform-Uniform/files/15292914/Transform.Uniform.Training.Files.zip)

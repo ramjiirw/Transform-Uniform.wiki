@@ -7,7 +7,7 @@
 
 ### **Download Transform for Uniform Training Files [Including User Guide]**
 
-_**The Transform tool can only be run on 32 Bit MS Access**_
+_**The Transform tool can only be run on <U>32 Bit MS Access</U>**_
 
 1. Download and unzip the files
 2. Place the files where 32 bit MS Access is installed

@@ -11,7 +11,7 @@ _**The Transform tool can only be run on 32 Bit MS Access**_
 
 1. Download and unzip the files
 2. Place the files where 32 bit MS Access is installed
-3. **Test opening the file 'Transform_v35 MASTER 1.2' using 32 bit MS Access**
+3. **Test opening the file 'Transform_v35 MASTER 1.2' <U>using 32 bit MS Access</U>**
 
 The opened transform tool will appear as below:
 
